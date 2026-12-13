@@ -11,8 +11,6 @@ description: "Kafka fundamentals: what it is, why it is a distributed log and no
 url: 2026/12/12/kafka-part1
 ---
 
-> Part 1 of 2 — the storage model. Part 2 covers the producer, the consumer, and delivery guarantees: [Kafka Part 2: Producing, Consuming, and Delivery Guarantees]({{< relref "Kafka-part2.md" >}}).
-
 ## 1. What Kafka is
 
 Kafka is a **distributed event streaming platform**.
