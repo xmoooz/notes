@@ -1,14 +1,14 @@
 ---
 title: "Kafka Part 2: Producing, Consuming, and Delivery Guarantees"
-date: 2026-12-12T23:30:00Z
-lastmod: 2026-12-12T23:30:00Z
+date: 2026-12-13T23:30:00Z
+lastmod: 2026-12-13T23:30:00Z
 draft: false
 categories: ["kafka", "distributed-systems"]
 tags: ["kafka", "producers", "consumers", "consumer-groups", "delivery-semantics", "exactly-once", "dlq"]
 series: ["kafka"]
 author: "xmoooz"
 description: "Kafka in practice: the producer path, acks and idempotency, consumer groups and rebalancing, offset commits, delivery semantics, retries and DLQ, and consumer lag."
-url: 2026/12/12/kafka-part2
+url: 2026/12/13/kafka-part2
 ---
 
 ## 1. The producer path
